@@ -1,0 +1,8 @@
+
+{
+  "name": "AI & ML Internship Mastery: Task 1",
+  "description": "A comprehensive companion app for AI/ML interns to master dataset understanding, data types, and initial exploratory data analysis using Pandas and Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
